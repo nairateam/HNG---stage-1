@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Profile Card - Oluwafemi Onabule</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+  </style>
+  <script src="https://kit.fontawesome.com/8dd4b16ac7.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <main>
+    <article class="profile-card" data-testid="test-profile-card" aria-labelledby="Oluwafemi Onabule">
+      <header class="profile-header">
+        <figure class="avatar" aria-hidden="false">
+          <img src="femi.jpeg" alt="User avatar" id="avatar-img" data-testid="test-user-avatar" />
+          <figcaption class="visually-hidden">User avatar</figcaption>
+        </figure>
+      </header>
+
+      <div class="profile-meta">
+        <h2 id="profile-name" data-testid="test-user-name">Oluwafemi Onabule</h2>
+        <p class="bio" data-testid="test-user-bio">I am a frontend developer. I love solving business problems with
+          codes, while listening to Lo-fi music. My wife says I am a workaholic, even though I disagree with her.
+          However,
+          give me a cup of coffee, a lofi music and I could spend the whole day glued to my monitor. I write rap music
+          at my leisure. My wife is currently forcing me to type this right now. I love her so much, she's the best
+          thing that's happened to me. And yes, big shout out to mini me.</p>
+        <div class="time" aria-live="polite">
+          &#x23F0; Current time: <span id="time-ms" data-testid="test-user-time">0</span>
+        </div>
+      </div>
+
+      <nav class="social" aria-label="Social links" data-testid="test-user-social-links">
+        <span id="social-heading">&#x1F4E7; Connect with me</span>
+        <ul id="social-connect">
+          <li><a href="http://x.com/dev_femi" target="_blank" rel="noopener noreferrer"
+              data-testid="test-user-social-twitter"><i class="fa-brands fa-twitter"></i></a></li>
+          <li><a href="https://github.com/nairateam" target="_blank" rel="noopener noreferrer"
+              data-testid="test-user-social-github"><i class="fa-brands fa-github"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/femi-dev/" target="_blank" rel="noopener noreferrer"
+              data-testid="test-user-social-linkedin"><i class="fa-brands fa-linkedin"></i></a></li>
+        </ul>
+      </nav>
+
+      <section class="additional-info" aria-labelledby="additional-info-heading">
+        <div class="hobbies" aria-labelledby="hobbies-heading">
+          <h3 id="hobbies-heading">&#x2764;&#xfe0f; Hobbies</h3>
+          <ul data-testid="test-user-hobbies">
+            <li>Reading</li>
+            <li>Music</li>
+            <li>Doing amebo with my wife.</li>
+          </ul>
+        </div>
+
+        <div class="dislikes" aria-labelledby="dislikes-heading">
+          <h3 id="dislikes-heading">&#x1F44E; Dislikes</h3>
+          <ul data-testid="test-user-dislikes">
+            <li>Manipulators</li>
+            <li>Dishonesty</li>
+            <li>Users</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+
+    <script src="script.js"></script>
+  </main>
+</body>
+
+</html>
