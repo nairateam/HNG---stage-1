@@ -30,10 +30,34 @@ a {
   border-radius: 30px;
   /* display: flex;
   align-items: start; */
-  padding: 20px;
+  padding: 0 20px 20px 20px;
   color: #FAFAFA;
   min-height: 250px;
   position: relative;
+}
+
+#nav-link {
+  border-radius: 18px;
+  border: 1px dotted #013131;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  background: #016b6b11;
+  z-index: 10;
+  /* ✅ changed from -1 to 10 */
+  list-style: none;
+}
+
+
+#nav-link>li,
+a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #FAFAFA;
+  cursor: pointer;
+  z-index: 2;
 }
 
 .profile-meta {
@@ -93,13 +117,14 @@ a {
 }
 
 .social {
+  display: flex;
+  align-items: center;
   padding: 20px;
 }
 
 #social-heading {
   font-size: 1.4rem;
   font-weight: 600;
-  margin-bottom: 10px;
   color: #016b6b;
 }
 
@@ -108,7 +133,6 @@ a {
   align-items: center;
   gap: 20px;
   list-style: none;
-  margin-top: 30px;
   flex-wrap: wrap;
 }
 
@@ -262,7 +286,7 @@ a {
     margin-top: 12px;
   }
 
-  #social-heading{
+  #social-heading {
     font-size: 1.1rem;
   }
 
@@ -270,5 +294,202 @@ a {
   .dislikes {
     padding: 14px;
     margin-bottom: 12px;
+  }
+}
+
+/* About Page */
+
+.about-section {
+  margin: 40px 0;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.about-section:first-of-type {
+  margin-top: 100px;
+}
+
+.about-section .left-section {
+  flex: 0 0 30%;
+}
+
+.about-section .left-section h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #016b6b;
+  margin-bottom: 20px;
+  line-height: 140%;
+}
+
+.about-section .right-section {
+  flex: 0 0 70%;
+  padding: 30px;
+  border: 1px solid #016b6b33;
+  border-right: 0;
+  border-left: 2px solid #016b6b55;
+  border-radius: 18px 0 0 18px;
+  background-color: #016b6b05;
+}
+
+.about-section .right-section p li {
+  font-size: 1rem;
+  line-height: 150%;
+}
+
+
+@media (max-width: 768px) {
+  .about-section {
+    flex-direction: column;
+    gap: 10px;
+    margin: 20px 0;
+  }
+
+  .about-section .left-section,
+  .about-section .right-section {
+    flex: 0 0 100%;
+  }
+
+  .about-section .left-section h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #016b6b;
+    margin-bottom: 10px;
+  }
+
+  .about-section .right-section>p {
+    font-size: 1rem;
+    line-height: 140%;
+  }
+}
+
+/* Contact */
+.contact-section {
+  max-width: 600px;
+  margin: 100px auto;
+  padding: 20px;
+  border-radius: 18px;
+  background-color: #016b6b05;
+  border-bottom: 2px solid #016b6b55;
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.1);
+}
+
+form {
+  width: 100%;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+textarea {
+  padding: 12px 10px;
+  margin-top: 8px;
+  border: 1px solid #016b6b33;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 16px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type="submit"] {
+  background-color: #016b6b;
+  color: #FAFAFA;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+input[type="submit"]:hover {
+  background-color: #014c4c;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 4px;
+  display: block;
+}
+
+.success-message {
+  color: #016b6b;
+  background-color: #e6f7f7;
+  border: 1px solid #016b6b55;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 20px;
+  text-align: center;
+  font-weight: 600;
+  display: none;
+  transition: opacity 0.4s ease;
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    margin: 40px 10px;
+    padding: 15px;
+  }
+
+  input,
+  textarea {
+    font-size: 14px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .contact-section {
+    margin: 60px 20px;
+    padding: 16px;
+  }
+
+  input,
+  textarea {
+    font-size: 15px;
+    padding: 10px 8px;
+  }
+
+  input[type="submit"] {
+    padding: 10px;
+    font-size: 15px;
+  }
+
+  .success-message {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    margin: 40px 10px;
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  input,
+  textarea {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  input[type="submit"] {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .error-message,
+  .success-message {
+    font-size: 13px;
   }
 }

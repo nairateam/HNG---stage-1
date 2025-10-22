@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Me - Oluwafemi Onabule</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&display=swap');
+    </style>
+    <script src="https://kit.fontawesome.com/8dd4b16ac7.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <main data-testid="test-about-page">
+        <article class="profile-card" data-testid="test-profile-card" aria-labelledby="Oluwafemi Onabule">
+            <header class="profile-header">
+                <figure class="avatar" aria-hidden="false">
+                    <img src="femi.jpeg" alt="User avatar" id="avatar-img" data-testid="test-user-avatar" />
+                    <figcaption class="visually-hidden">User avatar</figcaption>
+                </figure>
+
+                <ul id="nav-link">
+                    <li>
+                        <i class="about-me/html" fa-brands fa-user"></i>
+                        <a href="">About Me</a>
+                    </li>
+                    <li>
+                        <i class="fa-brands fa-envelope"></i>
+                        <a href="contact-me.html">Contact Me</a>
+                    </li>
+                </ul>
+            </header>
+
+            <section class="contact-section" data-testid="test-about-bio">
+                <form id="contact-form" novalidate>
+                    <label for="name">Full Name:</label><br />
+                    <input type="text" id="name" name="name" data-testid="test-contact-name"
+                        aria-describedby="error-name" required />
+                    <div id="error-name" data-testid="test-contact-error-name" class="error-message"></div><br />
+
+                    <label for="email">Email:</label><br />
+                    <input type="email" id="email" name="email" data-testid="test-contact-email"
+                        aria-describedby="error-email" required />
+                    <div id="error-email" data-testid="test-contact-error-email" class="error-message"></div><br />
+
+                    <label for="subject">Subject:</label><br />
+                    <input type="text" id="subject" name="subject" data-testid="test-contact-subject"
+                        aria-describedby="error-subject" required />
+                    <div id="error-subject" data-testid="test-contact-error-subject" class="error-message"></div><br />
+
+                    <label for="message">Message:</label><br />
+                    <textarea id="message" name="message" rows="4" data-testid="test-contact-message"
+                        aria-describedby="error-message" required></textarea>
+                    <div id="error-message" data-testid="test-contact-error-message" class="error-message"></div><br />
+
+                    <input type="submit" data-testid="test-contact-submit" value="Submit" />
+                </form>
+
+                <div data-testid="test-contact-success" class="success-message" id="success-msg">
+                    Thank you! Your message has been sent successfully.
+                </div>
+            </section>
+        </article>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
